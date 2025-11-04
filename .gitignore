@@ -1,0 +1,13 @@
+# eclipse stuff
+.classpath
+.project
+.settings/
+
+# build output
+bin/
+target/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
